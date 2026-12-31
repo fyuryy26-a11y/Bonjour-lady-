@@ -26,6 +26,7 @@
       <button class="nav-item active" data-view="path"><span>01</span> مسار التعلم</button>
       <button class="nav-item" data-view="vocab"><span>02</span> دفتر المفردات</button>
       <button class="nav-item" data-view="method"><span>03</span> طريقتنا</button>
+      <button class="nav-item" data-view="review"><span>04</span> المراجعة والإتقان</button>
     </nav>
     <div class="sidebar-note"><span>✦</span><p>هدفنا ليس إنهاء الدروس بسرعة، بل أن تصبح الفرنسية مفهومة وقابلة للاستعمال.</p></div>
   </aside>
@@ -37,9 +38,11 @@
     </div>
     <div id="lessonView" class="view" hidden></div>
     <div id="vocabView" class="view" hidden><div class="page-heading"><div><span class="eyebrow">MON VOCABULAIRE</span><h2>دفتر المفردات</h2><p>الكلمات التي مررتِ بها في الدروس.</p></div></div><div id="vocabList" class="vocab-grid"></div></div>
+    <div id="reviewView" class="view" hidden><div class="page-heading"><div><span class="eyebrow">RÉVISION ACTIVE</span><h2>المراجعة والإتقان</h2><p>استرجاع من الذاكرة، مراجعة متباعدة، واختبارات تراكمية قصيرة.</p></div><span class="tag">RÉVISION</span></div><div id="reviewContent"></div></div>
     <div id="methodView" class="view" hidden><div class="page-heading"><div><span class="eyebrow">NOTRE MÉTHODE</span><h2>كيف سنتعلم؟</h2><p>من الفهم إلى الاستعمال، دون قفزات.</p></div></div><div class="method-grid"><article class="method-card"><span>01</span><h3>أفهم أولاً</h3><p>شرح بالعربية، أمثلة قصيرة، ومفردات محدودة في سياق واضح.</p></article><article class="method-card"><span>02</span><h3>أتدرّب تدريجياً</h3><p>ألاحظ النموذج، أختار الإجابة، أكتب جملة بمساعدة قالب، ثم أتحقق.</p></article><article class="method-card"><span>03</span><h3>أثبت ما تعلمت</h3><p>تدريب موجه، ثم محاولة مستقلة بنموذج، واستماع ونطق. إذا لم أصل إلى 80% أعيد التدريب دون عقوبة.</p></article><article class="method-card"><span>04</span><h3>أنتقل بإتقان</h3><p>السرعة ليست معيار النجاح. ثبات الأساس أهم من عدد الدروس المنجزة.</p></article></div><div class="notice method-note"><span>♡</span><div><b>وتيرتك</b><p>ساعة يومياً، ستة أيام في الأسبوع، مع يوم مرن للمراجعة أو الراحة. هذا إطار مساعد لا موعد إجباري للانتقال.</p></div></div></div>
   </section>
 </main>
 <footer>Fait avec douceur · <b>Bonjour Chérie</b></footer>
 <script src="./app.js" defer></script>
+<script src="./review.js" defer></script>
 </body></html>
