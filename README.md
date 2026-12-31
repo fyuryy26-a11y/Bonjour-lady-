@@ -6,7 +6,7 @@ A progressive French-learning web app, built from A1 foundations with a **master
 - Arabic explanations with short French examples.
 - A1 sequence from sounds and alphabet through core grammar and the near future.
 - Recognition and guided practice before independent production.
-- Unit completion requires at least 85% on the checkpoint.
+- Unit completion requires at least 80% on the checkpoint.
 - Progress is stored in the browser using localStorage.
 - The app shell is cached for offline use after the first successful visit.
 
