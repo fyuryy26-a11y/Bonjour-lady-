@@ -30,3 +30,21 @@
 .text-btn{display:block;border:0;background:transparent;color:var(--rose-dark);font-weight:700;font-size:12px;padding:10px 0}
 #listeningHint,#listeningTranscript{padding:10px 12px;border-radius:9px;background:#f8eff1;color:var(--brown);font-size:13px}
 @media(max-width:520px){.guided-options{grid-template-columns:1fr}.teaching-step{gap:9px}.listening-phrase{font-size:15px}}
+
+
+/* Active recall and spaced review */
+.review-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.review-summary>div{background:#fffdfc;border:1px solid var(--line);border-radius:13px;padding:14px;text-align:center}
+.review-summary b{display:block;color:var(--rose-dark);font:700 22px 'DM Sans'}
+.review-summary span{font-size:11px;color:var(--muted)}
+.review-panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0}
+.review-panel h3{font-size:19px;margin:5px 0}.review-panel>p,.review-panel-head p{font-size:12px;color:var(--muted);margin:0 0 14px}
+.flashcard{border:1px solid #eadde0;background:#fffafa;border-radius:14px;padding:22px;text-align:center;margin-top:14px}
+.flashcard-word{font:700 25px 'DM Sans';direction:ltr;color:var(--brown);margin:16px 0 8px}
+.flashcard>p{font-size:12px;color:var(--muted)}
+.flashcard-answer{font-size:18px;font-weight:700;color:var(--rose-dark);padding:12px}
+.flashcard-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:10px}
+.review-empty{padding:20px;background:#fbf6f5;border-radius:10px;color:var(--muted);font-size:13px}
+.review-footnote{font-size:11px;color:var(--muted);line-height:1.8}
+.cumulative-quiz{margin-top:16px}.cumulative-quiz .exercise{margin:10px 0}
+@media(max-width:520px){.review-summary{gap:6px}.review-summary>div{padding:10px 5px}.review-summary b{font-size:19px}.review-panel{padding:15px}}
