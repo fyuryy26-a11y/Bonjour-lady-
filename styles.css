@@ -5,3 +5,28 @@
 @media(max-width:520px){.topbar{height:68px;padding:0 14px}.brand-mark{width:37px;height:37px}.brand strong{font-size:14px}.level-pill{display:none}.layout{padding:22px 14px 45px}.unit-card{grid-template-columns:36px 1fr;gap:10px;padding:13px}.unit-number{width:35px;height:35px}.unit-meta{grid-column:2;justify-content:space-between}.unit-info h3{font-size:14px}.unit-info p{font-size:11px}.page-heading{align-items:flex-start;gap:10px}.tag{font-size:9px;padding:5px 8px}.options,.vocab-grid,.method-grid{grid-template-columns:1fr}.lesson-panel{padding:17px}.example{align-items:flex-start;flex-wrap:wrap}.example strong{font-size:14px}.top-actions{gap:4px}.icon-btn{padding:6px 9px;font-size:10px}}
 
 .level-section{margin:24px 0 34px}.level-heading{display:flex;justify-content:space-between;align-items:center;margin:0 2px 10px}.level-heading h3{font-size:19px;margin:3px 0;color:var(--brown)}.level-count{font:600 12px 'DM Sans';color:var(--rose-dark);background:#f7edf0;padding:6px 10px;border-radius:20px}.level-progress{height:5px;background:#eee5e4;border-radius:9px;overflow:hidden;margin:0 0 12px}.level-progress i{display:block;height:100%;background:var(--rose-dark);border-radius:9px}.level-units{display:grid;gap:10px}.level-section+.level-section{border-top:1px solid var(--line);padding-top:20px}
+
+/* Progressive lesson experience */
+.lesson-opening{border-top:3px solid var(--rose)}
+.warmup{margin-top:18px;padding:15px 17px;background:#fbf6f4;border:1px solid #eee4df;border-radius:12px}
+.warmup b{color:var(--brown);font-size:13px}.warmup p{margin:5px 0 0;color:#756768;font-size:13px}
+.teaching-step{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.teaching-step:last-of-type{border-bottom:0}
+.step-index{width:30px;height:30px;border-radius:10px;background:var(--rose-pale);color:var(--rose-dark);display:grid;place-items:center;font:700 10px 'DM Sans'}
+.teaching-step h4{margin:0 0 4px;font-size:14px;color:var(--brown)}
+.teaching-step p{margin:0;color:#776b6b;font-size:13px;line-height:1.9}
+.practice-panel h3,.lesson-panel>h3{margin-top:12px}
+.guided-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.guided-option{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;color:var(--ink);font-size:13px}
+.guided-option.selected{border-color:var(--rose-dark)}
+.guided-option.correct{border-color:#8ba28d;background:#f0f5f0}
+.guided-option.wrong{border-color:#c88c8c;background:#fff3f2}
+.answer-explain,.model-answer{padding:12px 14px;border-radius:10px;background:#f5eff0;color:var(--brown);font-size:13px;margin:10px 0}
+.sentence-frame{padding:13px 15px;background:#fbf4f5;border-right:3px solid var(--rose-dark);border-radius:8px;color:var(--brown);font:600 14px 'DM Sans';direction:ltr;text-align:left;margin:12px 0}
+#learnerResponse{width:100%;resize:vertical;min-height:72px;border:1px solid var(--line);border-radius:10px;padding:12px;font:14px 'Tajawal',sans-serif;color:var(--ink);background:#fff;margin-bottom:10px}
+#learnerResponse:focus{outline:2px solid #e6cbd4;border-color:var(--rose-dark)}
+.micro-note{font-size:11px;color:var(--muted);margin:9px 0 0}
+.listening-phrase{font:600 17px 'DM Sans';direction:ltr;text-align:left;color:var(--brown);padding:13px;background:#fbf6f5;border-radius:10px}
+.text-btn{display:block;border:0;background:transparent;color:var(--rose-dark);font-weight:700;font-size:12px;padding:10px 0}
+#listeningHint,#listeningTranscript{padding:10px 12px;border-radius:9px;background:#f8eff1;color:var(--brown);font-size:13px}
+@media(max-width:520px){.guided-options{grid-template-columns:1fr}.teaching-step{gap:9px}.listening-phrase{font-size:15px}}
