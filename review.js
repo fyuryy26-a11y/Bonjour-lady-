@@ -31,7 +31,8 @@
       '<section class="review-panel"><span class="eyebrow">TEST CUMULATIF</span><h3>اختبار تراكمي</h3><p>أسئلة مختارة من الدروس التي أكملتِها، حتى نتحقق من بقاء المعرفة بعد الانتقال.</p><button class="primary-btn" id="startCumulative" '+(cards.length?'':'disabled')+'>ابدئي اختباراً تراكمياً</button><div id="cumulativeArea"></div>'+
       (latest ? '<p class="micro-note">آخر نتيجة: '+latest.score+'% · '+new Date(latest.at).toLocaleDateString("ar-MA")+'</p>' : '')+'</section>'+
       '<p class="review-footnote">المراجعة المتباعدة اقتراح مساعد: إذا تذكرتِ الكلمة نؤجلها تدريجياً، وإذا نسيتِها تعود قريباً. تقدّم الدروس الأصلي لا يتغير.</p>';
-    if (cards.length) renderCard(due[0] || cards[0], due.length);
+    if (cards.length && due.length) renderCard(due[0], due.length);
+    else if (cards.length) document.getElementById("flashcardArea").innerHTML = '<div class="review-empty">أحسنتِ، لا توجد بطاقات مستحقة الآن. عودي غداً لتثبيت ما تعلمتِه، أو ابدئي الاختبار التراكمي.</div>';
     document.getElementById("startCumulative")?.addEventListener("click", startAssessment);
   }
   function renderCard(card, dueCount) {
