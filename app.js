@@ -10,6 +10,56 @@ const lessons = [
 {id:8,title:"الوقت والروتين اليومي",fr:"L’heure et la routine",desc:"أوقات اليوم وأفعال الروتين والتعبير عن التكرار.",goal:"فهم عبارات يومية بسيطة عن الروتين.",explain:"نستعمل le matin (صباحاً)، l’après-midi (بعد الظهر)، le soir (مساءً). كلمات التكرار تساعدنا على وصف العادات: toujours دائماً، souvent غالباً، parfois أحياناً، jamais أبداً. سنتعلم الأفعال الانعكاسية بالتدرج.",examples:[["Je travaille le matin.","أعمل صباحاً."],["J’étudie le soir.","أدرس مساءً."],["Je lis souvent.","أقرأ غالباً."],["Je me réveille à sept heures.","أستيقظ في السابعة."]],words:[["le matin","الصباح"],["le soir","المساء"],["toujours","دائماً"],["souvent","غالباً"],["parfois","أحياناً"],["se réveiller","يستيقظ"]],questions:[["Le matin تعني:",["الصباح","المساء","الليل"],0],["Souvent تعني:",["أبداً","غالباً","أحياناً"],1],["Je travaille le soir تعني:",["أعمل مساءً","أدرس صباحاً","أنام مساءً"],0],["Toujours تعني:",["أحياناً","دائماً","نادراً"],1],["À sept heures تعني:",["في السابعة","في التاسعة","غداً"],0]]},
 {id:9,title:"المستقبل القريب والمراجعة",fr:"Le futur proche et révision A1",desc:"التعبير عن نية قريبة باستعمال aller + infinitif، ثم تثبيت أساسيات A1.",goal:"فهم بنية المستقبل القريب وربطها بما سبق.",explain:"نكوّن المستقبل القريب بتصريف aller في المضارع ثم وضع الفعل الأساسي في المصدر: Je vais travailler (سأعمل). هذا تركيب عملي وشائع. في نهاية هذه الوحدة نراجع ما تعلمناه قبل الانتقال إلى A2.",examples:[["Je vais étudier.","سأدرس."],["Tu vas travailler.","ستعمل."],["Elle va lire.","ستقرأ."],["Nous allons apprendre.","سنتعلم."]],words:[["aller","يذهب"],["je vais","أنا ذاهب / سوف"],["tu vas","أنت سوف"],["demain","غداً"],["bientôt","قريباً"]],questions:[["المستقبل القريب يتكون من:",["être + اسم","aller + مصدر","avoir + صفة"],1],["Je … étudier.",["vais","va","allons"],0],["Elle … lire.",["vas","va","vont"],1],["Demain تعني:",["اليوم","أمس","غداً"],2],["بعد aller يأتي الفعل:",["مصرفاً مع je","في المصدر","في الماضي"],1]]}
 ];
+
+/* Renforcement des unités restantes : questions supplémentaires sans toucher à l'index des unités ni au progrès local. */
+const reinforcementQuestions = {
+4: [
+["Nous … deux enfants. (avoir)",["avons","avez","ont"],0],
+["Vous … un frère ?",["as","avez","ont"],1],
+["Ils … une grande famille.",["a","ont","avons"],1],
+["كيف نقول «لدي أخت»؟",["J'ai une sœur","Je suis une sœur","Je as une sœur"],0],
+["في الفرنسية نقول العمر باستعمال:",["être","avoir","aller"],1]
+],
+5: [
+["Ils … français. (parler)",["parle","parlons","parlent"],2],
+["Vous … au Maroc. (habiter)",["habitez","habitent","habites"],0],
+["Nous … beaucoup. (travailler)",["travaillez","travaillons","travaillent"],1],
+["للوصول إلى جذر الفعل parler نحذف:",["-er","-ons","-ent"],0],
+["النهاية المناسبة مع vous في أفعال -ER هي:",["-e","-ez","-ent"],1]
+],
+6: [
+["Elles sont … (content)",["content","contente","contentes"],2],
+["Un garçon …",["marocaine","marocain","marocains"],1],
+["Des maisons …",["petit","petite","petites"],2],
+["في الجمع المؤنث نضيف غالباً:",["s بعد صيغة المؤنث","e فقط","ons"],0],
+["اختر العبارة الصحيحة:",["une petit table","un petite table","une petite table"],2]
+],
+7: [
+["Le livre est … la table. (فوق)",["sur","sous","dans"],0],
+["Le chat est … la chaise. (تحت)",["sous","sur","à côté"],0],
+["Il y a … stylos dans le sac.",["un","des","une"],1],
+["À côté de تعني:",["داخل","بجانب","فوق"],1],
+["اختر الجملة الصحيحة:",["Il a y un livre","Il y a un livre","Y il a un livre"],1]
+],
+8: [
+["Je me … à sept heures. (réveiller)",["réveille","réveilles","réveillent"],0],
+["Nous étudions … soir.",["le","la","les"],0],
+["Parfois تعني:",["دائماً","أحياناً","أبداً"],1],
+["Je ne travaille … le dimanche.",["jamais","toujours","souvent"],0],
+["Le matin يأتي قبل:",["le soir","la nuit","l'après-midi"],2]
+],
+9: [
+["Vous … apprendre le français.",["allez","allons","vas"],0],
+["Ils … travailler demain.",["va","vont","allez"],1],
+["Je vais … un livre.",["lis","lire","lu"],1],
+["Nous … visiter Rabat.",["allons","allez","vont"],0],
+["في futur proche يبقى الفعل الأساسي:",["في المصدر","في الماضي","مصرفاً مع الفاعل"],0]
+]
+};
+lessons.forEach((lesson, index) => {
+  if (reinforcementQuestions[index]) lesson.questions.push(...reinforcementQuestions[index]);
+});
+
 const state = JSON.parse(localStorage.getItem("bonjourCherieProgress")||'{"completed":[],"best":{},"vocabSeen":[]}');
 let activeLesson = null, answers = {};
 const $ = s => document.querySelector(s);
